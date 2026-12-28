@@ -1,0 +1,14 @@
+{
+  "at": "2026-12-28T10:46:34.623234+00:00",
+  "questions": 22,
+  "recall_at_1": 0.773,
+  "recall_at_5": 0.909,
+  "mrr": 0.835,
+  "answerable_answered": 1.0,
+  "unanswerable_refused": 1.0,
+  "unanswerable": 16,
+  "held_out_refused": 0.9,
+  "held_out_answered": 0.9,
+  "held_out": 20,
+  "note": "A small hand-written set on the starter library. The refusal rule was tuned on the main questions; the held-out figures were not used for tuning."
+}
